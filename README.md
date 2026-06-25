@@ -1,0 +1,1 @@
+# Real-Time-agriculture-loss-reporting-and-moniterni-ng-system
